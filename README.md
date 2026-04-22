@@ -21,16 +21,32 @@
 ---
 
 ## 🛠 Skills  
-- Research & Documentation  
-- Presentation (PPT)  
-- Basic IT Concepts  
+
+### 💻 Technical Skills  
+- Basic Programming  
+- Data Structures (Heap, Algorithms)  
+- Digital Logic Design (DLD)  
+- Problem Solving  
+
+### 📊 Academic Skills  
+- Research & Analysis  
+- Report Writing  
+- PPT Presentation Design  
+- Survey Creation (Google Forms)  
+
+### 🧠 Soft Skills  
+- Communication  
+- Time Management  
+- Team Work  
+- Critical Thinking  
 
 ---
 
 ## 📫 Contact  
-- Email: your email here  
-- LinkedIn: your link here  
+
+- 📧 Email: tatheerzahra010@gmail.com  
+- 🔗 LinkedIn: https://linkedin.com/in/yourprofile  
 
 ---
 
-⭐ “Always learning and improving in the IT field”
+⭐ Always learning and improving in the IT field
