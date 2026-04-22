@@ -1,20 +1,36 @@
-# 👩‍💻 Tatheer Zahra
+# 👩‍💻 Tatheer Zahra  
 
-## 📌 Project: Freelancing Ethics in IT Industry
+🎓 BSCS Student | 💻 IT Enthusiast | 📊 Research Learner  
 
-I am currently working on a project focused on ethical practices in freelancing within the IT industry. This project includes research, survey analysis, and development of a code of ethics.
+---
 
-## 🔍 Project Features
-- Survey on freelancing ethics
-- Data analysis and results
-- Ethical guidelines for freelancers
-- Case studies
+## 🚀 My Projects Portfolio  
 
-## 📊 Tools Used
-- Google Forms (for survey)
-- GitHub (for project management)
-- MS Word / PDF (for documentation)
+### 💡 Smart Motion-Based Lighting System  
+🔗 https://github.com/yourusername/Smart-Motion-System  
 
-## 📫 Contact
-- LinkedIn: https://linkedin.com/in/yourprofile
-- Email: your email here
+### 📊 Heap Insertion Time Analysis  
+🔗 https://github.com/yourusername/Heap-Insertion-Time  
+
+### 📌 HES Project  
+🔗 https://github.com/yourusername/HES-Project  
+
+### 🔌 DLD Project  
+🔗 https://github.com/yourusername/DLD-Project  
+
+---
+
+## 🛠 Skills  
+- Research & Documentation  
+- Presentation (PPT)  
+- Basic IT Concepts  
+
+---
+
+## 📫 Contact  
+- Email: your email here  
+- LinkedIn: your link here  
+
+---
+
+⭐ “Always learning and improving in the IT field”
