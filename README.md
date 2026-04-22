@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👩‍💻 Tatheer Zahra
 
-<!--
-**Tatheerzahra-010/Tatheerzahra-010** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📌 Project: Freelancing Ethics in IT Industry
 
-Here are some ideas to get you started:
+I am currently working on a project focused on ethical practices in freelancing within the IT industry. This project includes research, survey analysis, and development of a code of ethics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔍 Project Features
+- Survey on freelancing ethics
+- Data analysis and results
+- Ethical guidelines for freelancers
+- Case studies
+
+## 📊 Tools Used
+- Google Forms (for survey)
+- GitHub (for project management)
+- MS Word / PDF (for documentation)
+
+## 📫 Contact
+- LinkedIn: https://linkedin.com/in/yourprofile
+- Email: your email here
